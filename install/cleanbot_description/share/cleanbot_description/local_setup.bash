@@ -1,0 +1,1 @@
+/home/choi/cleanbot_ws/build/cleanbot_description/ament_cmake_environment_hooks/local_setup.bash

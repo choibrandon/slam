@@ -1,0 +1,16 @@
+/home/choi/cleanbot_ws/install/cleanbot_description/share/cleanbot_description/urdf/cleanbot.urdf.xacro
+/home/choi/cleanbot_ws/install/cleanbot_description/share/ament_index/resource_index/package_run_dependencies/cleanbot_description
+/home/choi/cleanbot_ws/install/cleanbot_description/share/ament_index/resource_index/parent_prefix_path/cleanbot_description
+/home/choi/cleanbot_ws/install/cleanbot_description/share/cleanbot_description/environment/ament_prefix_path.sh
+/home/choi/cleanbot_ws/install/cleanbot_description/share/cleanbot_description/environment/ament_prefix_path.dsv
+/home/choi/cleanbot_ws/install/cleanbot_description/share/cleanbot_description/environment/path.sh
+/home/choi/cleanbot_ws/install/cleanbot_description/share/cleanbot_description/environment/path.dsv
+/home/choi/cleanbot_ws/install/cleanbot_description/share/cleanbot_description/local_setup.bash
+/home/choi/cleanbot_ws/install/cleanbot_description/share/cleanbot_description/local_setup.sh
+/home/choi/cleanbot_ws/install/cleanbot_description/share/cleanbot_description/local_setup.zsh
+/home/choi/cleanbot_ws/install/cleanbot_description/share/cleanbot_description/local_setup.dsv
+/home/choi/cleanbot_ws/install/cleanbot_description/share/cleanbot_description/package.dsv
+/home/choi/cleanbot_ws/install/cleanbot_description/share/ament_index/resource_index/packages/cleanbot_description
+/home/choi/cleanbot_ws/install/cleanbot_description/share/cleanbot_description/cmake/cleanbot_descriptionConfig.cmake
+/home/choi/cleanbot_ws/install/cleanbot_description/share/cleanbot_description/cmake/cleanbot_descriptionConfig-version.cmake
+/home/choi/cleanbot_ws/install/cleanbot_description/share/cleanbot_description/package.xml

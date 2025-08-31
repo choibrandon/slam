@@ -1,0 +1,30 @@
+[0.006s] Invoking command in '/home/choi/cleanbot_ws/build/cleanbot_sim': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/choi/cleanbot_ws/src/cleanbot_sim -DCMAKE_INSTALL_PREFIX=/home/choi/cleanbot_ws/install/cleanbot_sim
+[0.014s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.093s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.138s] -- Configuring done
+[0.138s] -- Generating done
+[0.139s] -- Build files have been written to: /home/choi/cleanbot_ws/build/cleanbot_sim
+[0.141s] Invoked command in '/home/choi/cleanbot_ws/build/cleanbot_sim' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/choi/cleanbot_ws/src/cleanbot_sim -DCMAKE_INSTALL_PREFIX=/home/choi/cleanbot_ws/install/cleanbot_sim
+[0.142s] Invoking command in '/home/choi/cleanbot_ws/build/cleanbot_sim': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/choi/cleanbot_ws/build/cleanbot_sim -- -j12 -l12
+[0.171s] Invoked command in '/home/choi/cleanbot_ws/build/cleanbot_sim' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/choi/cleanbot_ws/build/cleanbot_sim -- -j12 -l12
+[0.172s] Invoking command in '/home/choi/cleanbot_ws/build/cleanbot_sim': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/choi/cleanbot_ws/build/cleanbot_sim
+[0.178s] -- Install configuration: ""
+[0.178s] -- Execute custom install script
+[0.179s] -- Up-to-date symlink: /home/choi/cleanbot_ws/install/cleanbot_sim/share/cleanbot_sim/launch/bringup.launch.py
+[0.179s] -- Up-to-date symlink: /home/choi/cleanbot_ws/install/cleanbot_sim/share/cleanbot_sim/worlds/mini_house.world
+[0.179s] -- Up-to-date symlink: /home/choi/cleanbot_ws/install/cleanbot_sim/share/ament_index/resource_index/package_run_dependencies/cleanbot_sim
+[0.179s] -- Up-to-date symlink: /home/choi/cleanbot_ws/install/cleanbot_sim/share/ament_index/resource_index/parent_prefix_path/cleanbot_sim
+[0.179s] -- Up-to-date symlink: /home/choi/cleanbot_ws/install/cleanbot_sim/share/cleanbot_sim/environment/ament_prefix_path.sh
+[0.179s] -- Up-to-date symlink: /home/choi/cleanbot_ws/install/cleanbot_sim/share/cleanbot_sim/environment/ament_prefix_path.dsv
+[0.180s] -- Up-to-date symlink: /home/choi/cleanbot_ws/install/cleanbot_sim/share/cleanbot_sim/environment/path.sh
+[0.180s] -- Up-to-date symlink: /home/choi/cleanbot_ws/install/cleanbot_sim/share/cleanbot_sim/environment/path.dsv
+[0.180s] -- Up-to-date symlink: /home/choi/cleanbot_ws/install/cleanbot_sim/share/cleanbot_sim/local_setup.bash
+[0.180s] -- Up-to-date symlink: /home/choi/cleanbot_ws/install/cleanbot_sim/share/cleanbot_sim/local_setup.sh
+[0.180s] -- Up-to-date symlink: /home/choi/cleanbot_ws/install/cleanbot_sim/share/cleanbot_sim/local_setup.zsh
+[0.180s] -- Up-to-date symlink: /home/choi/cleanbot_ws/install/cleanbot_sim/share/cleanbot_sim/local_setup.dsv
+[0.180s] -- Symlinking: /home/choi/cleanbot_ws/install/cleanbot_sim/share/cleanbot_sim/package.dsv
+[0.186s] -- Up-to-date symlink: /home/choi/cleanbot_ws/install/cleanbot_sim/share/ament_index/resource_index/packages/cleanbot_sim
+[0.186s] -- Up-to-date symlink: /home/choi/cleanbot_ws/install/cleanbot_sim/share/cleanbot_sim/cmake/cleanbot_simConfig.cmake
+[0.186s] -- Up-to-date symlink: /home/choi/cleanbot_ws/install/cleanbot_sim/share/cleanbot_sim/cmake/cleanbot_simConfig-version.cmake
+[0.186s] -- Up-to-date symlink: /home/choi/cleanbot_ws/install/cleanbot_sim/share/cleanbot_sim/package.xml
+[0.198s] Invoked command in '/home/choi/cleanbot_ws/build/cleanbot_sim' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/choi/cleanbot_ws/build/cleanbot_sim

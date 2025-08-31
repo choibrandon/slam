@@ -1,0 +1,97 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="cleanbot">
+  <!-- 기본 파라미터 -->
+  <xacro:property name="base_radius" value="0.18"/>
+  <xacro:property name="base_height" value="0.08"/>
+  <xacro:property name="wheel_radius" value="0.033"/>
+  <xacro:property name="wheel_width"  value="0.018"/>
+  <xacro:property name="wheel_sep"    value="0.160"/>
+
+  <!-- 프레임 루트 -->
+  <link name="base_footprint"/>
+  <joint name="base_footprint_to_base_link" type="fixed">
+    <parent link="base_footprint"/>
+    <child  link="base_link"/>
+  </joint>
+
+  <!-- 본체 -->
+  <link name="base_link">
+    <inertial><mass value="3.0"/><origin xyz="0 0 0"/><inertia ixx="0.02" iyy="0.02" izz="0.02" ixy="0" ixz="0" iyz="0"/></inertial>
+    <visual>
+      <origin xyz="0 0 ${base_height/2}" rpy="0 0 0"/>
+      <geometry><cylinder radius="${base_radius}" length="${base_height}"/></geometry>
+      <material name="gray"><color rgba="0.6 0.6 0.6 1"/></material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 ${base_height/2}" rpy="0 0 0"/>
+      <geometry><cylinder radius="${base_radius}" length="${base_height}"/></geometry>
+    </collision>
+  </link>
+
+  <!-- 왼/오 휠 -->
+  <link name="wheel_left_link">
+    <inertial><mass value="0.2"/><origin xyz="0 0 0"/><inertia ixx="0.001" iyy="0.001" izz="0.001" ixy="0" ixz="0" iyz="0"/></inertial>
+    <visual><geometry><cylinder radius="${wheel_radius}" length="${wheel_width}"/></geometry></visual>
+    <collision><geometry><cylinder radius="${wheel_radius}" length="${wheel_width}"/></geometry></collision>
+  </link>
+  <joint name="wheel_left_joint" type="continuous">
+    <parent link="base_link"/><child link="wheel_left_link"/>
+    <origin xyz="0 ${wheel_sep/2} ${wheel_radius}" rpy="0 ${pi/2} 0"/>
+    <axis xyz="0 0 1"/>
+  </joint>
+
+  <link name="wheel_right_link">
+    <inertial><mass value="0.2"/><origin xyz="0 0 0"/><inertia ixx="0.001" iyy="0.001" izz="0.001" ixy="0" ixz="0" iyz="0"/></inertial>
+    <visual><geometry><cylinder radius="${wheel_radius}" length="${wheel_width}"/></geometry></visual>
+    <collision><geometry><cylinder radius="${wheel_radius}" length="${wheel_width}"/></geometry></collision>
+  </link>
+  <joint name="wheel_right_joint" type="continuous">
+    <parent link="base_link"/><child link="wheel_right_link"/>
+    <origin xyz="0 -${wheel_sep/2} ${wheel_radius}" rpy="0 ${pi/2} 0"/>
+    <axis xyz="0 0 1"/>
+  </joint>
+
+  <!-- LiDAR -->
+  <link name="base_scan">
+    <inertial><mass value="0.1"/><origin xyz="0 0 0"/><inertia ixx="0.0001" iyy="0.0001" izz="0.0001" ixy="0" ixz="0" iyz="0"/></inertial>
+    <visual><origin xyz="0 0 ${base_height+0.03}"/><geometry><box size="0.04 0.04 0.03"/></geometry></visual>
+  </link>
+  <joint name="base_to_lidar" type="fixed">
+    <parent link="base_link"/><child link="base_scan"/>
+    <origin xyz="0 0 ${base_height}" rpy="0 0 0"/>
+  </joint>
+
+  <!-- Gazebo 플러그인: diff_drive + 레이센서 -->
+  <gazebo>
+    <plugin name="diff_drive" filename="libgazebo_ros_diff_drive.so">
+      <update_rate>50</update_rate>
+      <left_joint>wheel_left_joint</left_joint>
+      <right_joint>wheel_right_joint</right_joint>
+      <wheel_separation>${wheel_sep}</wheel_separation>
+      <wheel_diameter>${2*wheel_radius}</wheel_diameter>
+      <cmd_vel_topic>/cmd_vel</cmd_vel_topic>
+      <odom_topic>/odom</odom_topic>
+      <odom_frame>odom</odom_frame>
+      <base_frame>base_footprint</base_frame>
+      <publish_odom>true</publish_odom>
+      <publish_tf>true</publish_tf>
+    </plugin>
+  </gazebo>
+
+  <gazebo reference="base_scan">
+    <sensor type="ray" name="lidar">
+      <update_rate>10</update_rate>
+      <ray>
+        <scan><horizontal><samples>720</samples><resolution>1</resolution><min_angle>-1.5708</min_angle><max_angle>1.5708</max_angle></horizontal></scan>
+        <range><min>0.12</min><max>6.0</max><resolution>0.01</resolution></range>
+        <noise><type>gaussian</type><mean>0.0</mean><stddev>0.01</stddev></noise>
+      </ray>
+      <plugin name="lidar_plugin" filename="libgazebo_ros_ray_sensor.so">
+        <ros>
+          <remapping>scan:=/scan</remapping>
+        </ros>
+        <frame_name>base_scan</frame_name>
+      </plugin>
+    </sensor>
+  </gazebo>
+</robot>

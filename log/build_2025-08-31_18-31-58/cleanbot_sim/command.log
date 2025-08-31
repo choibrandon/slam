@@ -1,0 +1,6 @@
+Invoking command in '/home/choi/cleanbot_ws/build/cleanbot_sim': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/choi/cleanbot_ws/src/cleanbot_sim -DCMAKE_INSTALL_PREFIX=/home/choi/cleanbot_ws/install/cleanbot_sim
+Invoked command in '/home/choi/cleanbot_ws/build/cleanbot_sim' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/choi/cleanbot_ws/src/cleanbot_sim -DCMAKE_INSTALL_PREFIX=/home/choi/cleanbot_ws/install/cleanbot_sim
+Invoking command in '/home/choi/cleanbot_ws/build/cleanbot_sim': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/choi/cleanbot_ws/build/cleanbot_sim -- -j12 -l12
+Invoked command in '/home/choi/cleanbot_ws/build/cleanbot_sim' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/choi/cleanbot_ws/build/cleanbot_sim -- -j12 -l12
+Invoking command in '/home/choi/cleanbot_ws/build/cleanbot_sim': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/choi/cleanbot_ws/build/cleanbot_sim
+Invoked command in '/home/choi/cleanbot_ws/build/cleanbot_sim' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/choi/cleanbot_ws/build/cleanbot_sim

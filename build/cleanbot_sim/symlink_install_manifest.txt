@@ -1,0 +1,17 @@
+/home/choi/cleanbot_ws/install/cleanbot_sim/share/cleanbot_sim/launch/bringup.launch.py
+/home/choi/cleanbot_ws/install/cleanbot_sim/share/cleanbot_sim/worlds/mini_house.world
+/home/choi/cleanbot_ws/install/cleanbot_sim/share/ament_index/resource_index/package_run_dependencies/cleanbot_sim
+/home/choi/cleanbot_ws/install/cleanbot_sim/share/ament_index/resource_index/parent_prefix_path/cleanbot_sim
+/home/choi/cleanbot_ws/install/cleanbot_sim/share/cleanbot_sim/environment/ament_prefix_path.sh
+/home/choi/cleanbot_ws/install/cleanbot_sim/share/cleanbot_sim/environment/ament_prefix_path.dsv
+/home/choi/cleanbot_ws/install/cleanbot_sim/share/cleanbot_sim/environment/path.sh
+/home/choi/cleanbot_ws/install/cleanbot_sim/share/cleanbot_sim/environment/path.dsv
+/home/choi/cleanbot_ws/install/cleanbot_sim/share/cleanbot_sim/local_setup.bash
+/home/choi/cleanbot_ws/install/cleanbot_sim/share/cleanbot_sim/local_setup.sh
+/home/choi/cleanbot_ws/install/cleanbot_sim/share/cleanbot_sim/local_setup.zsh
+/home/choi/cleanbot_ws/install/cleanbot_sim/share/cleanbot_sim/local_setup.dsv
+/home/choi/cleanbot_ws/install/cleanbot_sim/share/cleanbot_sim/package.dsv
+/home/choi/cleanbot_ws/install/cleanbot_sim/share/ament_index/resource_index/packages/cleanbot_sim
+/home/choi/cleanbot_ws/install/cleanbot_sim/share/cleanbot_sim/cmake/cleanbot_simConfig.cmake
+/home/choi/cleanbot_ws/install/cleanbot_sim/share/cleanbot_sim/cmake/cleanbot_simConfig-version.cmake
+/home/choi/cleanbot_ws/install/cleanbot_sim/share/cleanbot_sim/package.xml

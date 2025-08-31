@@ -1,0 +1,37 @@
+-- The C compiler identification is GNU 11.4.0
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/choi/cleanbot_ws/build/cleanbot_sim
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/choi/cleanbot_ws/install/cleanbot_sim/share/cleanbot_sim/launch/bringup.launch.py
+-- Symlinking: /home/choi/cleanbot_ws/install/cleanbot_sim/share/cleanbot_sim/worlds/mini_house.world
+-- Symlinking: /home/choi/cleanbot_ws/install/cleanbot_sim/share/ament_index/resource_index/package_run_dependencies/cleanbot_sim
+-- Symlinking: /home/choi/cleanbot_ws/install/cleanbot_sim/share/ament_index/resource_index/parent_prefix_path/cleanbot_sim
+-- Symlinking: /home/choi/cleanbot_ws/install/cleanbot_sim/share/cleanbot_sim/environment/ament_prefix_path.sh
+-- Symlinking: /home/choi/cleanbot_ws/install/cleanbot_sim/share/cleanbot_sim/environment/ament_prefix_path.dsv
+-- Symlinking: /home/choi/cleanbot_ws/install/cleanbot_sim/share/cleanbot_sim/environment/path.sh
+-- Symlinking: /home/choi/cleanbot_ws/install/cleanbot_sim/share/cleanbot_sim/environment/path.dsv
+-- Symlinking: /home/choi/cleanbot_ws/install/cleanbot_sim/share/cleanbot_sim/local_setup.bash
+-- Symlinking: /home/choi/cleanbot_ws/install/cleanbot_sim/share/cleanbot_sim/local_setup.sh
+-- Symlinking: /home/choi/cleanbot_ws/install/cleanbot_sim/share/cleanbot_sim/local_setup.zsh
+-- Symlinking: /home/choi/cleanbot_ws/install/cleanbot_sim/share/cleanbot_sim/local_setup.dsv
+-- Symlinking: /home/choi/cleanbot_ws/install/cleanbot_sim/share/cleanbot_sim/package.dsv
+-- Symlinking: /home/choi/cleanbot_ws/install/cleanbot_sim/share/ament_index/resource_index/packages/cleanbot_sim
+-- Symlinking: /home/choi/cleanbot_ws/install/cleanbot_sim/share/cleanbot_sim/cmake/cleanbot_simConfig.cmake
+-- Symlinking: /home/choi/cleanbot_ws/install/cleanbot_sim/share/cleanbot_sim/cmake/cleanbot_simConfig-version.cmake
+-- Symlinking: /home/choi/cleanbot_ws/install/cleanbot_sim/share/cleanbot_sim/package.xml
